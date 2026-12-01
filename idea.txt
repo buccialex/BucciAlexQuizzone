@@ -14,6 +14,8 @@ Classe Domanda:
 Classe Quiz:
 	attributi:
 		listaDomande = ArrayList<Domanda>
+		conduttore = Conduttore
+		player = Player
 
 	metodi:
 		costruttore
