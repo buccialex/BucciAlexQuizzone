@@ -79,7 +79,12 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(quizCard1, gridBagConstraints);
 
+        quizCard2.setColoreAccento(new java.awt.Color(0, 0, 102));
+        quizCard2.setImmagineConduttore(new javax.swing.ImageIcon(getClass().getResource("/image/Conti-SELECT_1.png"))); // NOI18N
+        quizCard2.setImmagineStudio(new javax.swing.ImageIcon(getClass().getResource("/image/studioEREDITA.jpg"))); // NOI18N
+        quizCard2.setNomeConduttore("Carlo Conti");
         quizCard2.setRitardoIngresso(300);
+        quizCard2.setTitolo("L'Eredità");
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 22;
         gridBagConstraints.gridy = 0;
