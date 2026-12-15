@@ -124,7 +124,19 @@
         </Container>
         <Container class="buccialexquizzone.QuizCard" name="quizCard3">
           <Properties>
+            <Property name="coloreAccento" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="cc" green="ff" red="cc" type="rgb"/>
+            </Property>
+            <Property name="etichetta" type="java.lang.String" value="L&apos;originale"/>
+            <Property name="immagineConduttore" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/image/Rocco-SELECT_1.png"/>
+            </Property>
+            <Property name="immagineStudio" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/image/studioQUIZZONE.jpg"/>
+            </Property>
+            <Property name="nomeConduttore" type="java.lang.String" value="Ennio Rocco"/>
             <Property name="ritardoIngresso" type="int" value="600"/>
+            <Property name="titolo" type="java.lang.String" value="Quizzone"/>
           </Properties>
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignGridBagLayout" value="org.netbeans.modules.form.compat2.layouts.DesignGridBagLayout$GridBagConstraintsDescription">

@@ -93,7 +93,13 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(quizCard2, gridBagConstraints);
 
+        quizCard3.setColoreAccento(new java.awt.Color(204, 255, 204));
+        quizCard3.setEtichetta("L'originale");
+        quizCard3.setImmagineConduttore(new javax.swing.ImageIcon(getClass().getResource("/image/Rocco-SELECT_1.png"))); // NOI18N
+        quizCard3.setImmagineStudio(new javax.swing.ImageIcon(getClass().getResource("/image/studioQUIZZONE.jpg"))); // NOI18N
+        quizCard3.setNomeConduttore("Ennio Rocco");
         quizCard3.setRitardoIngresso(600);
+        quizCard3.setTitolo("Quizzone");
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 14;
