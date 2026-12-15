@@ -34,15 +34,14 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         jPanel2 = new javax.swing.JPanel();
         jPanel3 = new javax.swing.JPanel();
         jLabel2 = new javax.swing.JLabel();
-        jLabel3 = new javax.swing.JLabel();
+        lblAvantiUnAltro = new javax.swing.JLabel();
         jPanel4 = new javax.swing.JPanel();
+        jLabel3 = new javax.swing.JLabel();
         jPanel5 = new javax.swing.JPanel();
         jPanel6 = new javax.swing.JPanel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(960, 720));
         setMinimumSize(new java.awt.Dimension(960, 720));
-        setPreferredSize(new java.awt.Dimension(960, 720));
         setResizable(false);
 
         jPanel1.setBackground(new java.awt.Color(255, 204, 51));
@@ -70,19 +69,29 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         jPanel2Layout.rowHeights = new int[] {0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0};
         jPanel2.setLayout(jPanel2Layout);
 
-        jPanel3.setBackground(new java.awt.Color(102, 102, 102));
+        jPanel3.setBackground(new java.awt.Color(255, 204, 153));
         jPanel3.setLayout(new java.awt.GridBagLayout());
 
         jLabel2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/image/Bonolis-SELECT_1.png"))); // NOI18N
         jLabel2.setMaximumSize(new java.awt.Dimension(120, 120));
         jLabel2.setMinimumSize(new java.awt.Dimension(120, 120));
-        jPanel3.add(jLabel2, new java.awt.GridBagConstraints());
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 0;
+        gridBagConstraints.gridy = 0;
+        jPanel3.add(jLabel2, gridBagConstraints);
 
-        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/image/studioAVANTIUNALTRO.jpg"))); // NOI18N
-        jLabel3.setMaximumSize(new java.awt.Dimension(400, 400));
-        jLabel3.setMinimumSize(new java.awt.Dimension(400, 400));
-        jPanel3.add(jLabel3, new java.awt.GridBagConstraints());
+        lblAvantiUnAltro.setFont(new java.awt.Font("Tw Cen MT Condensed", 1, 36)); // NOI18N
+        lblAvantiUnAltro.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblAvantiUnAltro.setText("Avanti un altro!");
+        lblAvantiUnAltro.setName("lblAvantiUnAltro"); // NOI18N
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 2;
+        gridBagConstraints.gridy = 0;
+        gridBagConstraints.fill = java.awt.GridBagConstraints.VERTICAL;
+        gridBagConstraints.ipadx = 40;
+        gridBagConstraints.ipady = 40;
+        jPanel3.add(lblAvantiUnAltro, gridBagConstraints);
 
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
@@ -91,6 +100,12 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.gridheight = 11;
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(jPanel3, gridBagConstraints);
+
+        jPanel4.setLayout(new java.awt.GridBagLayout());
+
+        jLabel3.setText("jLabel3");
+        jPanel4.add(jLabel3, new java.awt.GridBagConstraints());
+
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 22;
         gridBagConstraints.gridy = 2;
@@ -155,5 +170,6 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel4;
     private javax.swing.JPanel jPanel5;
     private javax.swing.JPanel jPanel6;
+    private javax.swing.JLabel lblAvantiUnAltro;
     // End of variables declaration//GEN-END:variables
 }
