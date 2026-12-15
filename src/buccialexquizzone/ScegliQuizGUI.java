@@ -108,7 +108,14 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(quizCard3, gridBagConstraints);
 
+        quizCard4.setColoreAccento(new java.awt.Color(204, 0, 0));
+        quizCard4.setEtichetta("...");
+        quizCard4.setImmagineConduttore(new javax.swing.ImageIcon(getClass().getResource("/image/Aisa-SELECT_1.png"))); // NOI18N
+        quizCard4.setImmagineStudio(new javax.swing.ImageIcon(getClass().getResource("/image/studioINFERNO.png"))); // NOI18N
+        quizCard4.setNomeConduttore("Aisa Emanuela");
         quizCard4.setRitardoIngresso(900);
+        quizCard4.setTestoPulsante("...");
+        quizCard4.setTitolo("...");
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 22;
         gridBagConstraints.gridy = 14;
