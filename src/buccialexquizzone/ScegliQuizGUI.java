@@ -65,6 +65,12 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         jPanel2Layout.columnWidths = new int[] {0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0};
         jPanel2Layout.rowHeights = new int[] {0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0, 45, 0};
         jPanel2.setLayout(jPanel2Layout);
+
+        quizCard1.setFocusCycleRoot(true);
+        quizCard1.setImmagineConduttore(new javax.swing.ImageIcon(getClass().getResource("/image/Bonolis-SELECT_1.png"))); // NOI18N
+        quizCard1.setImmagineStudio(new javax.swing.ImageIcon(getClass().getResource("/image/studioAVANTIUNALTRO.jpg"))); // NOI18N
+        quizCard1.setNomeConduttore("Paolo Bonolis");
+        quizCard1.setTitolo("Avanti un Altro!");
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 0;
@@ -72,6 +78,8 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.gridheight = 13;
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(quizCard1, gridBagConstraints);
+
+        quizCard2.setRitardoIngresso(300);
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 22;
         gridBagConstraints.gridy = 0;
@@ -79,6 +87,8 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.gridheight = 13;
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(quizCard2, gridBagConstraints);
+
+        quizCard3.setRitardoIngresso(600);
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 14;
@@ -86,6 +96,8 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         gridBagConstraints.gridheight = 13;
         gridBagConstraints.fill = java.awt.GridBagConstraints.BOTH;
         jPanel2.add(quizCard3, gridBagConstraints);
+
+        quizCard4.setRitardoIngresso(900);
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 22;
         gridBagConstraints.gridy = 14;
