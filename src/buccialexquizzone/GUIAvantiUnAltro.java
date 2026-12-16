@@ -37,7 +37,9 @@ public class GUIAvantiUnAltro extends javax.swing.JFrame {
         btnFalse = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setMaximumSize(new java.awt.Dimension(960, 720));
         setMinimumSize(new java.awt.Dimension(960, 720));
+        setResizable(false);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         javax.swing.GroupLayout barraProgressoQuiz1Layout = new javax.swing.GroupLayout(barraProgressoQuiz1);
@@ -81,12 +83,12 @@ public class GUIAvantiUnAltro extends javax.swing.JFrame {
         btnTrue.setBackground(new java.awt.Color(0, 204, 51));
         btnTrue.setFont(new java.awt.Font("Source Sans Pro Black", 0, 36)); // NOI18N
         btnTrue.setText("True");
-        getContentPane().add(btnTrue, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 660, 470, 60));
+        getContentPane().add(btnTrue, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 660, 470, 80));
 
         btnFalse.setBackground(new java.awt.Color(255, 102, 102));
         btnFalse.setFont(new java.awt.Font("Source Sans Pro Black", 0, 36)); // NOI18N
         btnFalse.setText("False");
-        getContentPane().add(btnFalse, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 660, 490, 60));
+        getContentPane().add(btnFalse, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 660, 490, 80));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

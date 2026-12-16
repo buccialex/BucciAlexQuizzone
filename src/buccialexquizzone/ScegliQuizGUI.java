@@ -47,7 +47,6 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         jPanel1.setLayout(new java.awt.GridBagLayout());
 
         jLabel1.setFont(new java.awt.Font("Agency FB", 1, 48)); // NOI18N
-        jLabel1.setForeground(new java.awt.Color(0, 0, 0));
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel1.setText("Seleziona un QUIZZONE!");
         gridBagConstraints = new java.awt.GridBagConstraints();
@@ -72,6 +71,11 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
         quizCard1.setImmagineStudio(new javax.swing.ImageIcon(getClass().getResource("/image/studioAVANTIUNALTRO.jpg"))); // NOI18N
         quizCard1.setNomeConduttore("Paolo Bonolis");
         quizCard1.setTitolo("Avanti un Altro!");
+        quizCard1.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                quizCard1MouseClicked(evt);
+            }
+        });
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 0;
@@ -129,6 +133,13 @@ public class ScegliQuizGUI extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void quizCard1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_quizCard1MouseClicked
+        GUIAvantiUnAltro g = new GUIAvantiUnAltro();
+        g.setLocationRelativeTo(this);
+        this.dispose();
+        g.setVisible(true);
+    }//GEN-LAST:event_quizCard1MouseClicked
 
     /**
      * @param args the command line arguments
