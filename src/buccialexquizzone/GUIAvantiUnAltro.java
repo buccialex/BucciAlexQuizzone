@@ -27,16 +27,16 @@ public class GUIAvantiUnAltro extends javax.swing.JFrame {
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
-        java.awt.GridBagConstraints gridBagConstraints;
 
         barraProgressoQuiz1 = new buccialexquizzone.BarraProgressoQuiz();
         jPanel1 = new javax.swing.JPanel();
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
+        jTextPane1 = new javax.swing.JTextPane();
         jLabel1 = new javax.swing.JLabel();
+        btnTrue = new javax.swing.JButton();
+        btnFalse = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(960, 720));
         setMinimumSize(new java.awt.Dimension(960, 720));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
@@ -55,17 +55,12 @@ public class GUIAvantiUnAltro extends javax.swing.JFrame {
 
         jPanel1.setBackground(new java.awt.Color(204, 153, 0));
 
-        jScrollPane1.setHorizontalScrollBarPolicy(javax.swing.ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
+        jScrollPane1.setBackground(new java.awt.Color(255, 153, 0));
 
-        jTextArea1.setEditable(false);
-        jTextArea1.setBackground(new java.awt.Color(204, 153, 0));
-        jTextArea1.setColumns(20);
-        jTextArea1.setFont(new java.awt.Font("Segoe UI Black", 0, 36)); // NOI18N
-        jTextArea1.setRows(5);
-        jTextArea1.setText("DIALOGO");
-        jTextArea1.setToolTipText("");
-        jTextArea1.setFocusable(false);
-        jScrollPane1.setViewportView(jTextArea1);
+        jTextPane1.setBackground(new java.awt.Color(255, 204, 51));
+        jTextPane1.setFont(new java.awt.Font("Yu Gothic UI Semibold", 0, 24)); // NOI18N
+        jTextPane1.setText("DIALOGO E DOMANDA");
+        jScrollPane1.setViewportView(jTextPane1);
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -82,6 +77,16 @@ public class GUIAvantiUnAltro extends javax.swing.JFrame {
 
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/image/gameBGAUA.png"))); // NOI18N
         getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 30, 960, 725));
+
+        btnTrue.setBackground(new java.awt.Color(0, 204, 51));
+        btnTrue.setFont(new java.awt.Font("Source Sans Pro Black", 0, 36)); // NOI18N
+        btnTrue.setText("True");
+        getContentPane().add(btnTrue, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 660, 470, 60));
+
+        btnFalse.setBackground(new java.awt.Color(255, 102, 102));
+        btnFalse.setFont(new java.awt.Font("Source Sans Pro Black", 0, 36)); // NOI18N
+        btnFalse.setText("False");
+        getContentPane().add(btnFalse, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 660, 490, 60));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -113,9 +118,11 @@ public class GUIAvantiUnAltro extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private buccialexquizzone.BarraProgressoQuiz barraProgressoQuiz1;
+    private javax.swing.JButton btnFalse;
+    private javax.swing.JButton btnTrue;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
+    private javax.swing.JTextPane jTextPane1;
     // End of variables declaration//GEN-END:variables
 }
